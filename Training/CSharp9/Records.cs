@@ -1,3 +1,4 @@
+// ReSharper disable RedundantExplicitPositionalPropertyDeclaration
 namespace Training.CSharp9;
 
 public class Records
@@ -15,5 +16,9 @@ public class Records
         Console.WriteLine(p3);
     }
 
-    public record Person(string FirstName, string LastName);
+    private record Person(string FirstName, string LastName)
+    {
+        public string FirstName { get; init; } = FirstName;
+        public string LastName { get; init; } = LastName;
+    }
 }
