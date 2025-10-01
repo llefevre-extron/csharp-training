@@ -17,3 +17,7 @@ public class FieldKeyword
         set => field = value ?? throw new ArgumentNullException(nameof(value));
     }
 }
+
+// - The 'field' keyword is used in property accessors to refer to the compiler-generated backing field.
+// - Enables field-like events in accessors and simple properties without manually declaring a backing field.
+// - Typical usage inside get/set: set => field = value; get => return field; (works with attributes/validation).

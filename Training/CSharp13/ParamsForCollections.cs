@@ -22,3 +22,6 @@ public class ParamsForCollections
             Console.Write($"{v} ");
     }
 }
+
+// - Params is no longer limited to array types; can now use with any recognised collection type.
+// - Includes any types that implement IEnumerable

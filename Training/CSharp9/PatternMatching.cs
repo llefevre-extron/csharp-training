@@ -97,3 +97,9 @@ public class PatternMatching
 
     private record Person(string Name, int Age, string City);
 }
+
+// - Pattern matching lets you test shape and extract data: is, switch expressions/statements.
+// - Patterns include type, constant, relational, logical (and/or/not), property, positional, and var.
+// - Combine with when guards for extra conditions; first matching pattern applies.
+// - Deconstruct with positional patterns and bind variables: case Point(var x, > 0).
+// - Enables concise, null-safe, and expressive branching over complex data.

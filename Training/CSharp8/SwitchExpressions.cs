@@ -41,3 +41,7 @@ public class SwitchExpressions
         Console.WriteLine(result2);
     }
 }
+
+// - Switch expressions provide concise, expression-based pattern matching: var r = x switch { ... }.
+// - Use patterns (constants, types, relational, positional, property) with => arms.
+// - Must be exhaustive; include a discard (_) or default arm to cover all cases.

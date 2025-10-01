@@ -47,3 +47,6 @@ public static class Enumerable
         public static IEnumerable<TSource> Combine(IEnumerable<TSource> first, IEnumerable<TSource> second) => null!;
     }
 }
+
+// - New syntax enables you to declare extension properties in addition to extension methods.
+// - Can also declare extension members that extend the type (static members), rather than an instance of the type.

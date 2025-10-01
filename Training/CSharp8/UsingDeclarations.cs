@@ -15,3 +15,8 @@ public class UsingDeclarations
         Console.WriteLine(reader2.ReadLine());
     }
 }
+
+// - Using declarations dispose resources at scope end without a nesting block.
+// - Syntax: using var stream = new FileStream(...); // disposed when scope exits
+// - Works with types implementing IDisposable or IAsyncDisposable (await using for async).
+// - Reduces indentation vs. using statement; lifetime is the enclosing scope.

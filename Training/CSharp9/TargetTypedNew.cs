@@ -12,6 +12,17 @@ public class TargetTypedNew
         names.Add("Alice");
         names.Add("Bob");
 
-        Console.WriteLine(string.Join(", ", names));
+        // Method return infers the type
+        names = GetList();
+    }
+
+    private static List<string> GetList()
+    {
+        return new();
     }
 }
+
+// - Target-typed new lets you omit the type in object creation when the target type is known.
+// - Syntax: Type t = new(...); or return new(...); parameter and tuple contexts also work.
+// - Improves readability and reduces repetition.
+// - Works with generics and nullable types; not allowed when the target type is ambiguous.

@@ -20,5 +20,24 @@ public class Records
     {
         public string FirstName { get; init; } = FirstName;
         public string LastName { get; init; } = LastName;
+
+        // With records, these are auto-generated
+        // public virtual bool Equals(Person? other)
+        // {
+        //     return other != null &&
+        //            FirstName == other.FirstName &&
+        //            LastName == other.LastName;
+        // }
+        //
+        // public override int GetHashCode()
+        // {
+        //     return HashCode.Combine(FirstName, LastName);
+        // }
     }
 }
+
+// - Records are reference types (record) or value types (record struct) with built-in value equality.
+// - Provide concise syntax for immutable data; records are immutable by default.
+// - Equality compares contained state (properties/fields) rather than object identity by default.
+// - Auto-generate: value-based Equals/GetHashCode, Deconstruct, ToString, and equality operators.
+// - Support positional parameters and init-only properties; can be sealed or inherit from other records.

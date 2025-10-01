@@ -21,3 +21,8 @@ public class StaticLocalFunctions
         }
     }
 }
+
+// - Static local functions are local methods declared with 'static' inside another method.
+// - They cannot capture outer (instance or local) variables; only use parameters and statics.
+// - Useful for helper logic with no captures: improves performance and clarity.
+// - Called like a normal method; defined after or before usage within the method scope.
